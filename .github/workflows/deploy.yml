@@ -1,4 +1,4 @@
-name: Deploy static content to Pages
+name: Deploy Website
 
 on:
   push:
@@ -34,6 +34,6 @@ jobs:
         with:
           path: '.'
 
-      - name: Deploy to GitHub Pages
+      - name: Deploy to GitHub pages
         id: deployment
         uses: actions/deploy-pages@v4
